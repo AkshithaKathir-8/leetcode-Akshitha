@@ -1,0 +1,14 @@
+// Last updated: 12/19/2026, 12:31:08 PM
+1class Solution {
+2    public int firstUniqChar(String s) {
+3       int freq[]=new int[256];
+4       for(int i=0;i<s.length();i++){
+5        freq[s.charAt(i)]++;
+6       } 
+7       for(int i=0;i<s.length();i++){
+8        if(freq[s.charAt(i)]==1)
+9        return i;
+10       } 
+11       return -1;
+12    }
+13}
